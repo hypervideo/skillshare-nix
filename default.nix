@@ -6,27 +6,27 @@
 
 let
   pname = "skillshare";
-  version = "0.35.0";
+  version = "0.36.1";
 
   sources = {
     "x86_64-darwin" = fetchurl {
       url = "https://github.com/runkids/skillshare/releases/download/v${version}/skillshare_${version}_darwin_amd64.tar.gz";
-      hash = "sha256-7lqj6ctR/n9uzr3KNoUllFoGLLOuwdKB7ZPnWgAO38k=";
+      hash = "sha256-lC8KxuVPa7Zhddi/5ryk2qmMCD8A3VwW0HhAHdNcen0=";
     };
 
     "aarch64-darwin" = fetchurl {
       url = "https://github.com/runkids/skillshare/releases/download/v${version}/skillshare_${version}_darwin_arm64.tar.gz";
-      hash = "sha256-vX6T1wS1eZj8brp2qI6rboOBN8lbfZZq26JpvWipaDo=";
+      hash = "sha256-HgVrhy8hHKGHKZ7IojKJKzLaCQRwKivGRNlZGB39hQw=";
     };
 
     "x86_64-linux" = fetchurl {
       url = "https://github.com/runkids/skillshare/releases/download/v${version}/skillshare_${version}_linux_amd64.tar.gz";
-      hash = "sha256-e9vPDjrcIIVTnfrOhLbrTS6v32KStszTxJurLfXlC70=";
+      hash = "sha256-l/1w7lZBdWv968605R04/c3ZU6HCZdLKEKQLvxnV8AI=";
     };
 
     "aarch64-linux" = fetchurl {
       url = "https://github.com/runkids/skillshare/releases/download/v${version}/skillshare_${version}_linux_arm64.tar.gz";
-      hash = "sha256-V95e3GtAtDnC0kiZ6hmVJP85CtchsMNp2UWJlZH7Qhg=";
+      hash = "sha256-t2VagwMgkHOC/KfXF1NX0goXBnenVK7k3QSU74knNRk=";
     };
   };
 
